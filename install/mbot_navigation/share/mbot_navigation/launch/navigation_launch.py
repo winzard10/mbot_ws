@@ -1,0 +1,1 @@
+/home/mbot/mbot_ws/src/mbot_navigation/launch/navigation_launch.py

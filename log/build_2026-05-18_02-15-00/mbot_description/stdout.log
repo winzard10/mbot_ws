@@ -1,0 +1,41 @@
+-- The C compiler identification is GNU 13.3.0
+-- The CXX compiler identification is GNU 13.3.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)
+-- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+-- Override CMake install command with custom implementation using symlinks instead of copying resources
+-- Found urdf: 2.10.0 (/opt/ros/jazzy/share/urdf/cmake)
+-- Found TinyXML2 via Config file: /usr/lib/aarch64-linux-gnu/cmake/tinyxml2
+-- Configuring done (3.0s)
+-- Generating done (0.0s)
+-- Build files have been written to: /home/mbot/mbot_ws/build/mbot_description
+-- Install configuration: ""
+-- Execute custom install script
+-- Symlinking: /home/mbot/mbot_ws/install/mbot_description/share/mbot_description/urdf/mbot_classic.urdf.xacro
+-- Symlinking: /home/mbot/mbot_ws/install/mbot_description/share/mbot_description/meshes/mbot-classic-simplied.dae
+-- Symlinking: /home/mbot/mbot_ws/install/mbot_description/share/mbot_description/meshes/wheel_l.stl
+-- Symlinking: /home/mbot/mbot_ws/install/mbot_description/share/mbot_description/meshes/wheel_r.stl
+-- Symlinking: /home/mbot/mbot_ws/install/mbot_description/share/ament_index/resource_index/package_run_dependencies/mbot_description
+-- Symlinking: /home/mbot/mbot_ws/install/mbot_description/share/ament_index/resource_index/parent_prefix_path/mbot_description
+-- Symlinking: /home/mbot/mbot_ws/install/mbot_description/share/mbot_description/environment/ament_prefix_path.sh
+-- Symlinking: /home/mbot/mbot_ws/install/mbot_description/share/mbot_description/environment/ament_prefix_path.dsv
+-- Symlinking: /home/mbot/mbot_ws/install/mbot_description/share/mbot_description/environment/path.sh
+-- Symlinking: /home/mbot/mbot_ws/install/mbot_description/share/mbot_description/environment/path.dsv
+-- Symlinking: /home/mbot/mbot_ws/install/mbot_description/share/mbot_description/local_setup.bash
+-- Symlinking: /home/mbot/mbot_ws/install/mbot_description/share/mbot_description/local_setup.sh
+-- Symlinking: /home/mbot/mbot_ws/install/mbot_description/share/mbot_description/local_setup.zsh
+-- Symlinking: /home/mbot/mbot_ws/install/mbot_description/share/mbot_description/local_setup.dsv
+-- Symlinking: /home/mbot/mbot_ws/install/mbot_description/share/mbot_description/package.dsv
+-- Symlinking: /home/mbot/mbot_ws/install/mbot_description/share/ament_index/resource_index/packages/mbot_description
+-- Symlinking: /home/mbot/mbot_ws/install/mbot_description/share/mbot_description/cmake/mbot_descriptionConfig.cmake
+-- Symlinking: /home/mbot/mbot_ws/install/mbot_description/share/mbot_description/cmake/mbot_descriptionConfig-version.cmake
+-- Symlinking: /home/mbot/mbot_ws/install/mbot_description/share/mbot_description/package.xml

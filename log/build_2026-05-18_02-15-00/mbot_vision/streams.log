@@ -1,0 +1,36 @@
+[1.238s] Invoking command in '/home/mbot/mbot_ws/build/mbot_vision': AMENT_PREFIX_PATH=/home/mbot/mbot_ws/install/camera_ros:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/mbot/mbot_ws/install/camera_ros:${CMAKE_PREFIX_PATH} DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/mbot/mbot_ws/install/camera_ros/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/mbot/mbot_ws/build/mbot_vision/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/mbot/mbot_ws/install/mbot_vision/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/mbot/mbot_ws/build/mbot_vision/build --no-deps symlink_data
+[1.695s] running develop
+[1.978s] running egg_info
+[1.978s] creating mbot_vision.egg-info
+[2.004s] writing mbot_vision.egg-info/PKG-INFO
+[2.005s] writing dependency_links to mbot_vision.egg-info/dependency_links.txt
+[2.005s] writing entry points to mbot_vision.egg-info/entry_points.txt
+[2.005s] writing requirements to mbot_vision.egg-info/requires.txt
+[2.005s] writing top-level names to mbot_vision.egg-info/top_level.txt
+[2.005s] writing manifest file 'mbot_vision.egg-info/SOURCES.txt'
+[2.059s] reading manifest file 'mbot_vision.egg-info/SOURCES.txt'
+[2.060s] writing manifest file 'mbot_vision.egg-info/SOURCES.txt'
+[2.131s] running build_ext
+[2.131s] Creating /home/mbot/mbot_ws/install/mbot_vision/lib/python3.12/site-packages/mbot-vision.egg-link (link to .)
+[2.132s] Installing apriltag_photo_capture script to /home/mbot/mbot_ws/install/mbot_vision/lib/mbot_vision
+[2.132s] Installing calibration_marker script to /home/mbot/mbot_ws/install/mbot_vision/lib/mbot_vision
+[2.132s] 
+[2.132s] Installed /home/mbot/mbot_ws/build/mbot_vision
+[2.132s] running symlink_data
+[2.133s] creating /home/mbot/mbot_ws/install/mbot_vision/share/ament_index
+[2.133s] creating /home/mbot/mbot_ws/install/mbot_vision/share/ament_index/resource_index
+[2.133s] creating /home/mbot/mbot_ws/install/mbot_vision/share/ament_index/resource_index/packages
+[2.133s] symbolically linking /home/mbot/mbot_ws/build/mbot_vision/resource/mbot_vision -> /home/mbot/mbot_ws/install/mbot_vision/share/ament_index/resource_index/packages
+[2.133s] symbolically linking /home/mbot/mbot_ws/build/mbot_vision/package.xml -> /home/mbot/mbot_ws/install/mbot_vision/share/mbot_vision
+[2.133s] creating /home/mbot/mbot_ws/install/mbot_vision/share/mbot_vision/calibration
+[2.133s] creating /home/mbot/mbot_ws/install/mbot_vision/share/mbot_vision/config
+[2.133s] symbolically linking /home/mbot/mbot_ws/build/mbot_vision/config/camera.yaml -> /home/mbot/mbot_ws/install/mbot_vision/share/mbot_vision/config
+[2.133s] symbolically linking /home/mbot/mbot_ws/build/mbot_vision/config/marker.yaml -> /home/mbot/mbot_ws/install/mbot_vision/share/mbot_vision/config
+[2.133s] symbolically linking /home/mbot/mbot_ws/build/mbot_vision/config/tags_custom48h12.yaml -> /home/mbot/mbot_ws/install/mbot_vision/share/mbot_vision/config
+[2.134s] creating /home/mbot/mbot_ws/install/mbot_vision/share/mbot_vision/launch
+[2.134s] symbolically linking /home/mbot/mbot_ws/build/mbot_vision/launch/calibration_marker.launch.py -> /home/mbot/mbot_ws/install/mbot_vision/share/mbot_vision/launch
+[2.134s] symbolically linking /home/mbot/mbot_ws/build/mbot_vision/launch/camera.launch.py -> /home/mbot/mbot_ws/install/mbot_vision/share/mbot_vision/launch
+[2.134s] symbolically linking /home/mbot/mbot_ws/build/mbot_vision/launch/apriltag_with_photos.launch.py -> /home/mbot/mbot_ws/install/mbot_vision/share/mbot_vision/launch
+[2.134s] symbolically linking /home/mbot/mbot_ws/build/mbot_vision/launch/apriltag.launch.py -> /home/mbot/mbot_ws/install/mbot_vision/share/mbot_vision/launch
+[2.134s] symbolically linking /home/mbot/mbot_ws/build/mbot_vision/launch/camera_rectify.launch.py -> /home/mbot/mbot_ws/install/mbot_vision/share/mbot_vision/launch
+[2.226s] Invoked command in '/home/mbot/mbot_ws/build/mbot_vision' returned '0': AMENT_PREFIX_PATH=/home/mbot/mbot_ws/install/camera_ros:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/mbot/mbot_ws/install/camera_ros:${CMAKE_PREFIX_PATH} DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/mbot/mbot_ws/install/camera_ros/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/mbot/mbot_ws/build/mbot_vision/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/mbot/mbot_ws/install/mbot_vision/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/mbot/mbot_ws/build/mbot_vision/build --no-deps symlink_data

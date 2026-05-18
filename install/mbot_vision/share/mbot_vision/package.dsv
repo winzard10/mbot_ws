@@ -1,0 +1,9 @@
+source;share/mbot_vision/hook/pythonpath.ps1
+source;share/mbot_vision/hook/pythonpath.dsv
+source;share/mbot_vision/hook/pythonpath.sh
+source;share/mbot_vision/hook/ament_prefix_path.ps1
+source;share/mbot_vision/hook/ament_prefix_path.dsv
+source;share/mbot_vision/hook/ament_prefix_path.sh
+source;../../build/mbot_vision/share/mbot_vision/hook/pythonpath_develop.ps1
+source;../../build/mbot_vision/share/mbot_vision/hook/pythonpath_develop.dsv
+source;../../build/mbot_vision/share/mbot_vision/hook/pythonpath_develop.sh

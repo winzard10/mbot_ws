@@ -1,0 +1,1 @@
+ament_cmake_symlink_install_targets("TARGET_FILES" "/home/mbot/mbot_ws/build/mbot_interfaces/rosidl_generator_py/mbot_interfaces/mbot_interfaces_s__rosidl_typesupport_fastrtps_c.so" "TARGETS" "mbot_interfaces_s__rosidl_typesupport_fastrtps_c" "DESTINATION" "lib/python3.12/site-packages/mbot_interfaces")

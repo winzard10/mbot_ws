@@ -1,0 +1,1 @@
+/home/mbot/mbot_ws/build/mbot_description/ament_cmake_core/mbot_descriptionConfig.cmake

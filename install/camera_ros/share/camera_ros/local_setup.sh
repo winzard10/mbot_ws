@@ -1,0 +1,1 @@
+/home/mbot/mbot_ws/build/camera_ros/ament_cmake_environment_hooks/local_setup.sh

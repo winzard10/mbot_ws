@@ -1,0 +1,1 @@
+/home/mbot/mbot_ws/src/mbot_navigation/launch/view_map.launch.py

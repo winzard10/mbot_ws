@@ -1,0 +1,1 @@
+/home/mbot/mbot_ws/build/mbot_interfaces/ament_cmake_environment_hooks/local_setup.zsh

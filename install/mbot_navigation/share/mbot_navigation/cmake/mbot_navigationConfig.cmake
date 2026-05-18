@@ -1,0 +1,1 @@
+/home/mbot/mbot_ws/build/mbot_navigation/ament_cmake_core/mbot_navigationConfig.cmake

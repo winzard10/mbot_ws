@@ -1,0 +1,14 @@
+package.xml
+setup.cfg
+setup.py
+launch/mbot_bringup.launch.py
+launch/mbot_viz.launch.py
+mbot_bringup/__init__.py
+mbot_bringup.egg-info/PKG-INFO
+mbot_bringup.egg-info/SOURCES.txt
+mbot_bringup.egg-info/dependency_links.txt
+mbot_bringup.egg-info/requires.txt
+mbot_bringup.egg-info/top_level.txt
+mbot_bringup.egg-info/zip-safe
+resource/mbot_bringup
+rviz/mbot_viz.rviz

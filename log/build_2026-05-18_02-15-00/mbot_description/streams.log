@@ -1,0 +1,47 @@
+[0.030s] Invoking command in '/home/mbot/mbot_ws/build/mbot_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/mbot/mbot_ws/src/mbot_description -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/mbot/mbot_ws/install/mbot_description
+[0.752s] -- The C compiler identification is GNU 13.3.0
+[1.234s] -- The CXX compiler identification is GNU 13.3.0
+[1.277s] -- Detecting C compiler ABI info
+[1.587s] -- Detecting C compiler ABI info - done
+[1.602s] -- Check for working C compiler: /usr/bin/cc - skipped
+[1.603s] -- Detecting C compile features
+[1.604s] -- Detecting C compile features - done
+[1.623s] -- Detecting CXX compiler ABI info
+[1.901s] -- Detecting CXX compiler ABI info - done
+[1.917s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[1.918s] -- Detecting CXX compile features
+[1.918s] -- Detecting CXX compile features - done
+[1.933s] -- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[2.349s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[2.620s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[2.752s] -- Found urdf: 2.10.0 (/opt/ros/jazzy/share/urdf/cmake)
+[2.883s] -- Found TinyXML2 via Config file: /usr/lib/aarch64-linux-gnu/cmake/tinyxml2
+[3.133s] -- Configuring done (3.0s)
+[3.139s] -- Generating done (0.0s)
+[3.143s] -- Build files have been written to: /home/mbot/mbot_ws/build/mbot_description
+[3.163s] Invoked command in '/home/mbot/mbot_ws/build/mbot_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/mbot/mbot_ws/src/mbot_description -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/mbot/mbot_ws/install/mbot_description
+[3.165s] Invoking command in '/home/mbot/mbot_ws/build/mbot_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/mbot/mbot_ws/build/mbot_description -- -j4 -l4
+[3.270s] Invoked command in '/home/mbot/mbot_ws/build/mbot_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/mbot/mbot_ws/build/mbot_description -- -j4 -l4
+[3.271s] Invoking command in '/home/mbot/mbot_ws/build/mbot_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/mbot/mbot_ws/build/mbot_description
+[3.294s] -- Install configuration: ""
+[3.297s] -- Execute custom install script
+[3.297s] -- Symlinking: /home/mbot/mbot_ws/install/mbot_description/share/mbot_description/urdf/mbot_classic.urdf.xacro
+[3.322s] -- Symlinking: /home/mbot/mbot_ws/install/mbot_description/share/mbot_description/meshes/mbot-classic-simplied.dae
+[3.348s] -- Symlinking: /home/mbot/mbot_ws/install/mbot_description/share/mbot_description/meshes/wheel_l.stl
+[3.375s] -- Symlinking: /home/mbot/mbot_ws/install/mbot_description/share/mbot_description/meshes/wheel_r.stl
+[3.405s] -- Symlinking: /home/mbot/mbot_ws/install/mbot_description/share/ament_index/resource_index/package_run_dependencies/mbot_description
+[3.429s] -- Symlinking: /home/mbot/mbot_ws/install/mbot_description/share/ament_index/resource_index/parent_prefix_path/mbot_description
+[3.457s] -- Symlinking: /home/mbot/mbot_ws/install/mbot_description/share/mbot_description/environment/ament_prefix_path.sh
+[3.489s] -- Symlinking: /home/mbot/mbot_ws/install/mbot_description/share/mbot_description/environment/ament_prefix_path.dsv
+[3.516s] -- Symlinking: /home/mbot/mbot_ws/install/mbot_description/share/mbot_description/environment/path.sh
+[3.542s] -- Symlinking: /home/mbot/mbot_ws/install/mbot_description/share/mbot_description/environment/path.dsv
+[3.573s] -- Symlinking: /home/mbot/mbot_ws/install/mbot_description/share/mbot_description/local_setup.bash
+[3.597s] -- Symlinking: /home/mbot/mbot_ws/install/mbot_description/share/mbot_description/local_setup.sh
+[3.625s] -- Symlinking: /home/mbot/mbot_ws/install/mbot_description/share/mbot_description/local_setup.zsh
+[3.648s] -- Symlinking: /home/mbot/mbot_ws/install/mbot_description/share/mbot_description/local_setup.dsv
+[3.674s] -- Symlinking: /home/mbot/mbot_ws/install/mbot_description/share/mbot_description/package.dsv
+[3.701s] -- Symlinking: /home/mbot/mbot_ws/install/mbot_description/share/ament_index/resource_index/packages/mbot_description
+[3.729s] -- Symlinking: /home/mbot/mbot_ws/install/mbot_description/share/mbot_description/cmake/mbot_descriptionConfig.cmake
+[3.754s] -- Symlinking: /home/mbot/mbot_ws/install/mbot_description/share/mbot_description/cmake/mbot_descriptionConfig-version.cmake
+[3.782s] -- Symlinking: /home/mbot/mbot_ws/install/mbot_description/share/mbot_description/package.xml
+[3.811s] Invoked command in '/home/mbot/mbot_ws/build/mbot_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/mbot/mbot_ws/build/mbot_description

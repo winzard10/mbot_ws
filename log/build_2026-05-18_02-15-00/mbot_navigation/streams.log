@@ -1,0 +1,56 @@
+[0.026s] Invoking command in '/home/mbot/mbot_ws/build/mbot_navigation': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/mbot/mbot_ws/src/mbot_navigation -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/mbot/mbot_ws/install/mbot_navigation
+[0.745s] -- The C compiler identification is GNU 13.3.0
+[1.223s] -- The CXX compiler identification is GNU 13.3.0
+[1.270s] -- Detecting C compiler ABI info
+[1.578s] -- Detecting C compiler ABI info - done
+[1.595s] -- Check for working C compiler: /usr/bin/cc - skipped
+[1.596s] -- Detecting C compile features
+[1.598s] -- Detecting C compile features - done
+[1.616s] -- Detecting CXX compiler ABI info
+[1.899s] -- Detecting CXX compiler ABI info - done
+[1.914s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[1.915s] -- Detecting CXX compile features
+[1.915s] -- Detecting CXX compile features - done
+[1.927s] -- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[2.391s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[2.620s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[2.929s] -- Configuring done (2.8s)
+[2.933s] -- Generating done (0.0s)
+[2.938s] -- Build files have been written to: /home/mbot/mbot_ws/build/mbot_navigation
+[2.953s] Invoked command in '/home/mbot/mbot_ws/build/mbot_navigation' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/mbot/mbot_ws/src/mbot_navigation -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/mbot/mbot_ws/install/mbot_navigation
+[2.954s] Invoking command in '/home/mbot/mbot_ws/build/mbot_navigation': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/mbot/mbot_ws/build/mbot_navigation -- -j4 -l4
+[3.057s] Invoked command in '/home/mbot/mbot_ws/build/mbot_navigation' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/mbot/mbot_ws/build/mbot_navigation -- -j4 -l4
+[3.086s] Invoking command in '/home/mbot/mbot_ws/build/mbot_navigation': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/mbot/mbot_ws/build/mbot_navigation
+[3.114s] -- Install configuration: ""
+[3.115s] -- Execute custom install script
+[3.117s] -- Symlinking: /home/mbot/mbot_ws/install/mbot_navigation/share/mbot_navigation/config/nav2_params.yaml
+[3.139s] -- Symlinking: /home/mbot/mbot_ws/install/mbot_navigation/share/mbot_navigation/config/slam_toolbox_hallway_mapping.yaml
+[3.164s] -- Symlinking: /home/mbot/mbot_ws/install/mbot_navigation/share/mbot_navigation/config/slam_toolbox_online_async.yaml
+[3.187s] -- Symlinking: /home/mbot/mbot_ws/install/mbot_navigation/share/mbot_navigation/launch/localization_launch.py
+[3.213s] -- Symlinking: /home/mbot/mbot_ws/install/mbot_navigation/share/mbot_navigation/launch/navigation_launch.py
+[3.236s] -- Symlinking: /home/mbot/mbot_ws/install/mbot_navigation/share/mbot_navigation/launch/slam_exploration_launch.py
+[3.259s] -- Symlinking: /home/mbot/mbot_ws/install/mbot_navigation/share/mbot_navigation/launch/slam_toolbox_online_async_launch.py
+[3.285s] -- Symlinking: /home/mbot/mbot_ws/install/mbot_navigation/share/mbot_navigation/launch/view_map.launch.py
+[3.309s] -- Symlinking: /home/mbot/mbot_ws/install/mbot_navigation/share/mbot_navigation/maps/.placeholder
+[3.335s] -- Symlinking: /home/mbot/mbot_ws/install/mbot_navigation/share/mbot_navigation/rviz/localization.rviz
+[3.360s] -- Symlinking: /home/mbot/mbot_ws/install/mbot_navigation/share/mbot_navigation/rviz/mapping.rviz
+[3.390s] -- Symlinking: /home/mbot/mbot_ws/install/mbot_navigation/share/mbot_navigation/rviz/navigation.rviz
+[3.414s] -- Symlinking: /home/mbot/mbot_ws/install/mbot_navigation/share/mbot_navigation/rviz/view_map.rviz
+[3.440s] -- Symlinking: /home/mbot/mbot_ws/install/mbot_navigation/lib/mbot_navigation/bruteforce_frontier_explorer.py
+[3.466s] -- Symlinking: /home/mbot/mbot_ws/install/mbot_navigation/lib/mbot_navigation/wavefront_frontier_explorer.py
+[3.493s] -- Symlinking: /home/mbot/mbot_ws/install/mbot_navigation/share/ament_index/resource_index/package_run_dependencies/mbot_navigation
+[3.521s] -- Symlinking: /home/mbot/mbot_ws/install/mbot_navigation/share/ament_index/resource_index/parent_prefix_path/mbot_navigation
+[3.549s] -- Symlinking: /home/mbot/mbot_ws/install/mbot_navigation/share/mbot_navigation/environment/ament_prefix_path.sh
+[3.575s] -- Symlinking: /home/mbot/mbot_ws/install/mbot_navigation/share/mbot_navigation/environment/ament_prefix_path.dsv
+[3.599s] -- Symlinking: /home/mbot/mbot_ws/install/mbot_navigation/share/mbot_navigation/environment/path.sh
+[3.625s] -- Symlinking: /home/mbot/mbot_ws/install/mbot_navigation/share/mbot_navigation/environment/path.dsv
+[3.653s] -- Symlinking: /home/mbot/mbot_ws/install/mbot_navigation/share/mbot_navigation/local_setup.bash
+[3.682s] -- Symlinking: /home/mbot/mbot_ws/install/mbot_navigation/share/mbot_navigation/local_setup.sh
+[3.707s] -- Symlinking: /home/mbot/mbot_ws/install/mbot_navigation/share/mbot_navigation/local_setup.zsh
+[3.732s] -- Symlinking: /home/mbot/mbot_ws/install/mbot_navigation/share/mbot_navigation/local_setup.dsv
+[3.759s] -- Symlinking: /home/mbot/mbot_ws/install/mbot_navigation/share/mbot_navigation/package.dsv
+[3.784s] -- Symlinking: /home/mbot/mbot_ws/install/mbot_navigation/share/ament_index/resource_index/packages/mbot_navigation
+[3.809s] -- Symlinking: /home/mbot/mbot_ws/install/mbot_navigation/share/mbot_navigation/cmake/mbot_navigationConfig.cmake
+[3.836s] -- Symlinking: /home/mbot/mbot_ws/install/mbot_navigation/share/mbot_navigation/cmake/mbot_navigationConfig-version.cmake
+[3.867s] -- Symlinking: /home/mbot/mbot_ws/install/mbot_navigation/share/mbot_navigation/package.xml
+[3.895s] Invoked command in '/home/mbot/mbot_ws/build/mbot_navigation' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/mbot/mbot_ws/build/mbot_navigation

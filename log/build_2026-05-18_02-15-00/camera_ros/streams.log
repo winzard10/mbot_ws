@@ -1,0 +1,99 @@
+[0.040s] Invoking command in '/home/mbot/mbot_ws/build/camera_ros': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/mbot/mbot_ws/src/camera_ros -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/mbot/mbot_ws/install/camera_ros
+[0.769s] -- The C compiler identification is GNU 13.3.0
+[1.248s] -- The CXX compiler identification is GNU 13.3.0
+[1.294s] -- Detecting C compiler ABI info
+[1.603s] -- Detecting C compiler ABI info - done
+[1.616s] -- Check for working C compiler: /usr/bin/cc - skipped
+[1.617s] -- Detecting C compile features
+[1.617s] -- Detecting C compile features - done
+[1.638s] -- Detecting CXX compiler ABI info
+[1.915s] -- Detecting CXX compiler ABI info - done
+[1.930s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[1.931s] -- Detecting CXX compile features
+[1.931s] -- Detecting CXX compile features - done
+[1.950s] -- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[2.381s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[2.644s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[2.769s] -- Found PkgConfig: /usr/bin/pkg-config (found version "1.8.1") 
+[2.779s] -- Found rclcpp: 28.1.10 (/opt/ros/jazzy/share/rclcpp/cmake)
+[2.929s] -- Found rosidl_generator_c: 4.6.5 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[2.967s] -- Found rosidl_generator_cpp: 4.6.5 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[3.023s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[3.067s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[3.317s] -- Found rmw_implementation_cmake: 7.3.2 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[3.331s] -- Found rmw_fastrtps_cpp: 8.4.2 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+[3.622s] -- Found OpenSSL: /usr/lib/aarch64-linux-gnu/libcrypto.so (found version "3.0.13")  
+[3.678s] -- Found FastRTPS: /opt/ros/jazzy/include (Required is at least version "2.13") 
+[3.738s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[3.974s] -- Found rclcpp_components: 28.1.10 (/opt/ros/jazzy/share/rclcpp_components/cmake)
+[4.091s] -- Found sensor_msgs: 5.3.6 (/opt/ros/jazzy/share/sensor_msgs/cmake)
+[4.244s] -- Found camera_info_manager: 5.1.7 (/opt/ros/jazzy/share/camera_info_manager/cmake)
+[4.273s] -- Setting yaml-cpp_DIR to: '/opt/ros/jazzy/share/yaml_cpp_vendor/cmake/../../../opt/yaml_cpp_vendor/share/cmake/yaml-cpp'
+[4.387s] -- Found cv_bridge: 4.1.0 (/opt/ros/jazzy/share/cv_bridge/cmake)
+[4.429s] -- Checking for module 'libcamera>=0.1'
+[4.486s] --   Found libcamera, version 0.5.1
+[4.614s] -- Found ament_lint_auto: 0.17.2 (/opt/ros/jazzy/share/ament_lint_auto/cmake)
+[4.993s] -- Added test 'clang_format' to check C / C++ code style
+[4.999s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[4.999s] -- Configured cppcheck include dirs: 
+[4.999s] -- Configured cppcheck exclude dirs and/or files: 
+[5.003s] -- Added test 'flake8' to check Python code syntax and style conventions
+[5.003s] -- Configured 'flake8' exclude dirs and/or files: 
+[5.005s] -- Added test 'lint_cmake' to check CMake code style
+[5.009s] -- Added test 'mypy' to statically type check Python code.
+[5.011s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[5.014s] -- Added test 'pyflakes' to perform static code analysis on Python code
+[5.017s] -- Added test 'xmllint' to check XML markup files
+[5.023s] -- Configuring done (4.8s)
+[5.094s] -- Generating done (0.0s)
+[5.113s] -- Build files have been written to: /home/mbot/mbot_ws/build/camera_ros
+[5.157s] Invoked command in '/home/mbot/mbot_ws/build/camera_ros' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/mbot/mbot_ws/src/camera_ros -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/mbot/mbot_ws/install/camera_ros
+[5.158s] Invoking command in '/home/mbot/mbot_ws/build/camera_ros': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/mbot/mbot_ws/build/camera_ros -- -j4 -l4
+[5.335s] [  7%] [32mBuilding CXX object CMakeFiles/param.dir/src/clamp.cpp.o[0m
+[5.335s] [ 15%] [32mBuilding CXX object CMakeFiles/param.dir/src/cv_to_pv.cpp.o[0m
+[5.361s] [ 30%] [32mBuilding CXX object CMakeFiles/utils.dir/src/format_mapping.cpp.o[0m
+[5.362s] [ 30%] [32mBuilding CXX object CMakeFiles/camera_node.dir/rclcpp_components/node_main_camera_node.cpp.o[0m
+[12.271s] [ 38%] [32mBuilding CXX object CMakeFiles/param.dir/src/pv_to_cv.cpp.o[0m
+[15.931s] [ 46%] [32mBuilding CXX object CMakeFiles/param.dir/src/types.cpp.o[0m
+[18.773s] [ 53%] [32mBuilding CXX object CMakeFiles/utils.dir/src/pretty_print.cpp.o[0m
+[19.153s] [ 61%] [32mBuilding CXX object CMakeFiles/param.dir/src/type_extent.cpp.o[0m
+[22.231s] [ 69%] [32mBuilding CXX object CMakeFiles/param.dir/src/ParameterHandler.cpp.o[0m
+[24.227s] [ 69%] Built target utils
+[27.881s] [ 76%] [32m[1mLinking CXX executable camera_node[0m
+[29.990s] [ 76%] Built target camera_node
+[33.750s] [ 84%] [32mBuilding CXX object CMakeFiles/param.dir/src/ParameterConflictHandler.cpp.o[0m
+[37.972s] [ 84%] Built target param
+[38.036s] [ 92%] [32mBuilding CXX object CMakeFiles/camera_component.dir/src/CameraNode.cpp.o[0m
+[56.107s] [100%] [32m[1mLinking CXX shared library libcamera_component.so[0m
+[57.575s] [100%] Built target camera_component
+[57.599s] Invoked command in '/home/mbot/mbot_ws/build/camera_ros' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/mbot/mbot_ws/build/camera_ros -- -j4 -l4
+[57.601s] Invoking command in '/home/mbot/mbot_ws/build/camera_ros': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/mbot/mbot_ws/build/camera_ros
+[57.619s] -- Install configuration: ""
+[57.619s] -- Execute custom install script
+[57.620s] -- Symlinking: /home/mbot/mbot_ws/install/camera_ros/lib/camera_ros/camera_node
+[57.640s] -- Symlinking: /home/mbot/mbot_ws/install/camera_ros/share/camera_ros/environment/library_path.sh
+[57.661s] -- Symlinking: /home/mbot/mbot_ws/install/camera_ros/share/camera_ros/environment/library_path.dsv
+[57.682s] -- Symlinking: /home/mbot/mbot_ws/install/camera_ros/share/camera_ros//launch/camera.launch.py
+[57.703s] -- Symlinking: /home/mbot/mbot_ws/install/camera_ros/share/ament_index/resource_index/package_run_dependencies/camera_ros
+[57.723s] -- Symlinking: /home/mbot/mbot_ws/install/camera_ros/share/ament_index/resource_index/parent_prefix_path/camera_ros
+[57.742s] -- Symlinking: /home/mbot/mbot_ws/install/camera_ros/share/camera_ros/environment/ament_prefix_path.sh
+[57.762s] -- Symlinking: /home/mbot/mbot_ws/install/camera_ros/share/camera_ros/environment/ament_prefix_path.dsv
+[57.782s] -- Symlinking: /home/mbot/mbot_ws/install/camera_ros/share/camera_ros/environment/path.sh
+[57.802s] -- Symlinking: /home/mbot/mbot_ws/install/camera_ros/share/camera_ros/environment/path.dsv
+[57.822s] -- Symlinking: /home/mbot/mbot_ws/install/camera_ros/share/camera_ros/local_setup.bash
+[57.841s] -- Symlinking: /home/mbot/mbot_ws/install/camera_ros/share/camera_ros/local_setup.sh
+[57.862s] -- Symlinking: /home/mbot/mbot_ws/install/camera_ros/share/camera_ros/local_setup.zsh
+[57.882s] -- Symlinking: /home/mbot/mbot_ws/install/camera_ros/share/camera_ros/local_setup.dsv
+[57.901s] -- Symlinking: /home/mbot/mbot_ws/install/camera_ros/share/camera_ros/package.dsv
+[57.921s] -- Symlinking: /home/mbot/mbot_ws/install/camera_ros/share/ament_index/resource_index/packages/camera_ros
+[57.942s] -- Symlinking: /home/mbot/mbot_ws/install/camera_ros/share/ament_index/resource_index/rclcpp_components/camera_ros
+[57.963s] -- Symlinking: /home/mbot/mbot_ws/install/camera_ros/share/camera_ros/cmake/ament_cmake_export_targets-extras.cmake
+[57.983s] -- Symlinking: /home/mbot/mbot_ws/install/camera_ros/share/camera_ros/cmake/ament_cmake_export_dependencies-extras.cmake
+[58.003s] -- Symlinking: /home/mbot/mbot_ws/install/camera_ros/share/camera_ros/cmake/camera_rosConfig.cmake
+[58.024s] -- Symlinking: /home/mbot/mbot_ws/install/camera_ros/share/camera_ros/cmake/camera_rosConfig-version.cmake
+[58.043s] -- Symlinking: /home/mbot/mbot_ws/install/camera_ros/share/camera_ros/package.xml
+[58.063s] -- Installing: /home/mbot/mbot_ws/install/camera_ros/lib/libcamera_component.so
+[58.075s] -- Set non-toolchain portion of runtime path of "/home/mbot/mbot_ws/install/camera_ros/lib/libcamera_component.so" to ""
+[58.075s] -- Installing: /home/mbot/mbot_ws/install/camera_ros/share/camera_ros/cmake/camera_componentTargetsExport.cmake
+[58.075s] -- Installing: /home/mbot/mbot_ws/install/camera_ros/share/camera_ros/cmake/camera_componentTargetsExport-noconfig.cmake
+[58.079s] Invoked command in '/home/mbot/mbot_ws/build/camera_ros' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/mbot/mbot_ws/build/camera_ros

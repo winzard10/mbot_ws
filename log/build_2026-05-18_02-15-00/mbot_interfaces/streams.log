@@ -1,0 +1,316 @@
+[0.025s] Invoking command in '/home/mbot/mbot_ws/build/mbot_interfaces': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/mbot/mbot_ws/src/mbot_interfaces -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/mbot/mbot_ws/install/mbot_interfaces
+[0.738s] -- The C compiler identification is GNU 13.3.0
+[1.216s] -- The CXX compiler identification is GNU 13.3.0
+[1.262s] -- Detecting C compiler ABI info
+[1.559s] -- Detecting C compiler ABI info - done
+[1.575s] -- Check for working C compiler: /usr/bin/cc - skipped
+[1.576s] -- Detecting C compile features
+[1.578s] -- Detecting C compile features - done
+[1.601s] -- Detecting CXX compiler ABI info
+[1.887s] -- Detecting CXX compiler ABI info - done
+[1.906s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[1.906s] -- Detecting CXX compile features
+[1.907s] -- Detecting CXX compile features - done
+[1.919s] -- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[2.365s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[2.588s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[2.731s] -- Found rosidl_default_generators: 1.6.0 (/opt/ros/jazzy/share/rosidl_default_generators/cmake)
+[2.760s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[2.922s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[3.065s] -- Found rosidl_adapter: 4.6.5 (/opt/ros/jazzy/share/rosidl_adapter/cmake)
+[3.080s] -- Found builtin_interfaces: 2.0.2 (/opt/ros/jazzy/share/builtin_interfaces/cmake)
+[3.119s] -- Found geometry_msgs: 5.3.6 (/opt/ros/jazzy/share/geometry_msgs/cmake)
+[4.830s] -- Found ament_cmake_ros: 0.12.0 (/opt/ros/jazzy/share/ament_cmake_ros/cmake)
+[6.129s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[9.240s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[9.275s] -- Found python_cmake_module: 0.11.1 (/opt/ros/jazzy/share/python_cmake_module/cmake)
+[9.681s] -- Found PythonExtra: /usr/bin/python3  
+[11.520s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter Development NumPy Development.Module Development.Embed 
+[12.159s] -- Configuring done (12.0s)
+[12.360s] -- Generating done (0.2s)
+[12.428s] -- Build files have been written to: /home/mbot/mbot_ws/build/mbot_interfaces
+[12.482s] Invoked command in '/home/mbot/mbot_ws/build/mbot_interfaces' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/mbot/mbot_ws/src/mbot_interfaces -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/mbot/mbot_ws/install/mbot_interfaces
+[12.483s] Invoking command in '/home/mbot/mbot_ws/build/mbot_interfaces': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/mbot/mbot_ws/build/mbot_interfaces -- -j4 -l4
+[12.912s] [  1%] [34m[1mGenerating type hashes for ROS interfaces[0m
+[12.924s] [  1%] Built target ament_cmake_python_symlink_mbot_interfaces
+[14.432s] running egg_info
+[14.438s] creating mbot_interfaces.egg-info
+[14.650s] writing mbot_interfaces.egg-info/PKG-INFO
+[14.653s] writing dependency_links to mbot_interfaces.egg-info/dependency_links.txt
+[14.657s] writing top-level names to mbot_interfaces.egg-info/top_level.txt
+[14.658s] writing manifest file 'mbot_interfaces.egg-info/SOURCES.txt'
+[14.735s] [  1%] Built target mbot_interfaces__rosidl_generator_type_description
+[14.813s] [  2%] [34m[1mGenerating C code for ROS interfaces[0m
+[14.854s] [  4%] [34m[1mGenerating C++ code for ROS interfaces[0m
+[14.952s] reading manifest file 'mbot_interfaces.egg-info/SOURCES.txt'
+[14.953s] writing manifest file 'mbot_interfaces.egg-info/SOURCES.txt'
+[15.074s] [  4%] Built target ament_cmake_python_build_mbot_interfaces_egg
+[18.649s] [  4%] Built target mbot_interfaces__cpp
+[18.787s] [  5%] [32mBuilding C object CMakeFiles/mbot_interfaces__rosidl_generator_c.dir/rosidl_generator_c/mbot_interfaces/msg/detail/encoders__functions.c.o[0m
+[18.805s] [  6%] [32mBuilding C object CMakeFiles/mbot_interfaces__rosidl_generator_c.dir/rosidl_generator_c/mbot_interfaces/msg/detail/encoders__description.c.o[0m
+[19.266s] [  8%] [32mBuilding C object CMakeFiles/mbot_interfaces__rosidl_generator_c.dir/rosidl_generator_c/mbot_interfaces/msg/detail/motor_pwm__functions.c.o[0m
+[19.591s] [  9%] [32mBuilding C object CMakeFiles/mbot_interfaces__rosidl_generator_c.dir/rosidl_generator_c/mbot_interfaces/msg/detail/motor_pwm__type_support.c.o[0m
+[19.731s] [ 10%] [32mBuilding C object CMakeFiles/mbot_interfaces__rosidl_generator_c.dir/rosidl_generator_c/mbot_interfaces/msg/detail/motor_velocity__description.c.o[0m
+[19.986s] [ 12%] [32mBuilding C object CMakeFiles/mbot_interfaces__rosidl_generator_c.dir/rosidl_generator_c/mbot_interfaces/msg/detail/motor_velocity__functions.c.o[0m
+[20.130s] [ 13%] [32mBuilding C object CMakeFiles/mbot_interfaces__rosidl_generator_c.dir/rosidl_generator_c/mbot_interfaces/msg/detail/motor_velocity__type_support.c.o[0m
+[20.291s] [ 14%] [32mBuilding C object CMakeFiles/mbot_interfaces__rosidl_generator_c.dir/rosidl_generator_c/mbot_interfaces/msg/detail/battery_adc__description.c.o[0m
+[20.518s] [ 16%] [32mBuilding C object CMakeFiles/mbot_interfaces__rosidl_generator_c.dir/rosidl_generator_c/mbot_interfaces/msg/detail/battery_adc__functions.c.o[0m
+[20.826s] [ 17%] [32mBuilding C object CMakeFiles/mbot_interfaces__rosidl_generator_c.dir/rosidl_generator_c/mbot_interfaces/msg/detail/battery_adc__type_support.c.o[0m
+[20.956s] [ 18%] [32mBuilding C object CMakeFiles/mbot_interfaces__rosidl_generator_c.dir/rosidl_generator_c/mbot_interfaces/msg/detail/pose2_d_array__description.c.o[0m
+[21.150s] [ 20%] [32mBuilding C object CMakeFiles/mbot_interfaces__rosidl_generator_c.dir/rosidl_generator_c/mbot_interfaces/msg/detail/pose2_d_array__functions.c.o[0m
+[21.457s] [ 21%] [32mBuilding C object CMakeFiles/mbot_interfaces__rosidl_generator_c.dir/rosidl_generator_c/mbot_interfaces/msg/detail/pose2_d_array__type_support.c.o[0m
+[21.873s] [ 22%] [32mBuilding C object CMakeFiles/mbot_interfaces__rosidl_generator_c.dir/rosidl_generator_c/mbot_interfaces/msg/detail/motor_pwm__description.c.o[0m
+[22.066s] [ 24%] [32mBuilding C object CMakeFiles/mbot_interfaces__rosidl_generator_c.dir/rosidl_generator_c/mbot_interfaces/msg/detail/encoders__type_support.c.o[0m
+[22.234s] [ 25%] [32m[1mLinking C shared library libmbot_interfaces__rosidl_generator_c.so[0m
+[22.557s] [ 25%] Built target mbot_interfaces__rosidl_generator_c
+[22.622s] [ 27%] [34m[1mGenerating C introspection for ROS interfaces[0m
+[24.333s] [ 28%] [32mBuilding C object CMakeFiles/mbot_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/mbot_interfaces/msg/detail/encoders__type_support.c.o[0m
+[24.515s] [ 29%] [32mBuilding C object CMakeFiles/mbot_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/mbot_interfaces/msg/detail/motor_pwm__type_support.c.o[0m
+[24.702s] [ 31%] [32mBuilding C object CMakeFiles/mbot_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/mbot_interfaces/msg/detail/motor_velocity__type_support.c.o[0m
+[24.884s] [ 32%] [32mBuilding C object CMakeFiles/mbot_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/mbot_interfaces/msg/detail/battery_adc__type_support.c.o[0m
+[25.088s] [ 33%] [32mBuilding C object CMakeFiles/mbot_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/mbot_interfaces/msg/detail/pose2_d_array__type_support.c.o[0m
+[25.291s] [ 35%] [32m[1mLinking C shared library libmbot_interfaces__rosidl_typesupport_introspection_c.so[0m
+[25.505s] [ 35%] Built target mbot_interfaces__rosidl_typesupport_introspection_c
+[25.559s] [ 36%] [34m[1mGenerating C++ introspection for ROS interfaces[0m
+[26.928s] [ 37%] [32mBuilding CXX object CMakeFiles/mbot_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/mbot_interfaces/msg/detail/encoders__type_support.cpp.o[0m
+[28.354s] [ 39%] [32mBuilding CXX object CMakeFiles/mbot_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/mbot_interfaces/msg/detail/motor_pwm__type_support.cpp.o[0m
+[29.299s] [ 40%] [32mBuilding CXX object CMakeFiles/mbot_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/mbot_interfaces/msg/detail/motor_velocity__type_support.cpp.o[0m
+[30.217s] [ 41%] [32mBuilding CXX object CMakeFiles/mbot_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/mbot_interfaces/msg/detail/battery_adc__type_support.cpp.o[0m
+[31.008s] [ 43%] [32mBuilding CXX object CMakeFiles/mbot_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/mbot_interfaces/msg/detail/pose2_d_array__type_support.cpp.o[0m
+[31.896s] [ 44%] [32m[1mLinking CXX shared library libmbot_interfaces__rosidl_typesupport_introspection_cpp.so[0m
+[32.191s] [ 44%] Built target mbot_interfaces__rosidl_typesupport_introspection_cpp
+[32.220s] [ 45%] [34m[1mGenerating C++ type support dispatch for ROS interfaces[0m
+[33.204s] [ 47%] [32mBuilding CXX object CMakeFiles/mbot_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/mbot_interfaces/msg/encoders__type_support.cpp.o[0m
+[34.004s] [ 48%] [32mBuilding CXX object CMakeFiles/mbot_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/mbot_interfaces/msg/motor_pwm__type_support.cpp.o[0m
+[34.790s] [ 50%] [32mBuilding CXX object CMakeFiles/mbot_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/mbot_interfaces/msg/motor_velocity__type_support.cpp.o[0m
+[35.498s] [ 51%] [32mBuilding CXX object CMakeFiles/mbot_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/mbot_interfaces/msg/battery_adc__type_support.cpp.o[0m
+[36.266s] [ 52%] [32mBuilding CXX object CMakeFiles/mbot_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/mbot_interfaces/msg/pose2_d_array__type_support.cpp.o[0m
+[37.521s] [ 54%] [32m[1mLinking CXX shared library libmbot_interfaces__rosidl_typesupport_cpp.so[0m
+[37.761s] [ 54%] Built target mbot_interfaces__rosidl_typesupport_cpp
+[37.792s] [ 55%] [34m[1mGenerating C type support for eProsima Fast-RTPS[0m
+[38.900s] [ 56%] [32mBuilding CXX object CMakeFiles/mbot_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/mbot_interfaces/msg/detail/encoders__type_support_c.cpp.o[0m
+[39.770s] [ 58%] [32mBuilding CXX object CMakeFiles/mbot_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/mbot_interfaces/msg/detail/motor_pwm__type_support_c.cpp.o[0m
+[40.611s] [ 59%] [32mBuilding CXX object CMakeFiles/mbot_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/mbot_interfaces/msg/detail/motor_velocity__type_support_c.cpp.o[0m
+[41.459s] [ 60%] [32mBuilding CXX object CMakeFiles/mbot_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/mbot_interfaces/msg/detail/battery_adc__type_support_c.cpp.o[0m
+[42.510s] [ 62%] [32mBuilding CXX object CMakeFiles/mbot_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/mbot_interfaces/msg/detail/pose2_d_array__type_support_c.cpp.o[0m
+[43.356s] [ 63%] [32m[1mLinking CXX shared library libmbot_interfaces__rosidl_typesupport_fastrtps_c.so[0m
+[43.526s] [ 63%] Built target mbot_interfaces__rosidl_typesupport_fastrtps_c
+[43.552s] [ 64%] [34m[1mGenerating C++ type support for eProsima Fast-RTPS[0m
+[44.490s] [ 66%] [32mBuilding CXX object CMakeFiles/mbot_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/mbot_interfaces/msg/detail/dds_fastrtps/encoders__type_support.cpp.o[0m
+[45.286s] [ 67%] [32mBuilding CXX object CMakeFiles/mbot_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/mbot_interfaces/msg/detail/dds_fastrtps/motor_velocity__type_support.cpp.o[0m
+[46.025s] [ 68%] [32mBuilding CXX object CMakeFiles/mbot_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/mbot_interfaces/msg/detail/dds_fastrtps/battery_adc__type_support.cpp.o[0m
+[46.798s] [ 70%] [32mBuilding CXX object CMakeFiles/mbot_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/mbot_interfaces/msg/detail/dds_fastrtps/pose2_d_array__type_support.cpp.o[0m
+[47.597s] [ 71%] [32mBuilding CXX object CMakeFiles/mbot_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/mbot_interfaces/msg/detail/dds_fastrtps/motor_pwm__type_support.cpp.o[0m
+[48.347s] [ 72%] [32m[1mLinking CXX shared library libmbot_interfaces__rosidl_typesupport_fastrtps_cpp.so[0m
+[48.534s] [ 72%] Built target mbot_interfaces__rosidl_typesupport_fastrtps_cpp
+[48.559s] [ 74%] [34m[1mGenerating C type support dispatch for ROS interfaces[0m
+[49.197s] [ 75%] [32mBuilding CXX object CMakeFiles/mbot_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/mbot_interfaces/msg/encoders__type_support.cpp.o[0m
+[49.279s] [ 77%] [32mBuilding CXX object CMakeFiles/mbot_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/mbot_interfaces/msg/battery_adc__type_support.cpp.o[0m
+[49.357s] [ 78%] [32mBuilding CXX object CMakeFiles/mbot_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/mbot_interfaces/msg/pose2_d_array__type_support.cpp.o[0m
+[49.437s] [ 79%] [32mBuilding CXX object CMakeFiles/mbot_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/mbot_interfaces/msg/motor_velocity__type_support.cpp.o[0m
+[49.515s] [ 81%] [32mBuilding CXX object CMakeFiles/mbot_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/mbot_interfaces/msg/motor_pwm__type_support.cpp.o[0m
+[49.592s] [ 82%] [32m[1mLinking CXX shared library libmbot_interfaces__rosidl_typesupport_c.so[0m
+[49.681s] [ 82%] Built target mbot_interfaces__rosidl_typesupport_c
+[49.729s] [ 82%] Built target mbot_interfaces
+[49.777s] [ 83%] [34m[1mGenerating Python code for ROS interfaces[0m
+[51.069s] [ 83%] Built target mbot_interfaces__py
+[51.114s] [ 85%] [32mBuilding C object CMakeFiles/mbot_interfaces__rosidl_generator_py.dir/rosidl_generator_py/mbot_interfaces/msg/_encoders_s.c.o[0m
+[51.410s] [ 86%] [32mBuilding C object CMakeFiles/mbot_interfaces__rosidl_generator_py.dir/rosidl_generator_py/mbot_interfaces/msg/_battery_adc_s.c.o[0m
+[51.636s] [ 87%] [32mBuilding C object CMakeFiles/mbot_interfaces__rosidl_generator_py.dir/rosidl_generator_py/mbot_interfaces/msg/_pose2_d_array_s.c.o[0m
+[51.856s] [ 89%] [32mBuilding C object CMakeFiles/mbot_interfaces__rosidl_generator_py.dir/rosidl_generator_py/mbot_interfaces/msg/_motor_velocity_s.c.o[0m
+[52.073s] [ 90%] [32mBuilding C object CMakeFiles/mbot_interfaces__rosidl_generator_py.dir/rosidl_generator_py/mbot_interfaces/msg/_motor_pwm_s.c.o[0m
+[52.286s] [ 91%] [32m[1mLinking C shared library libmbot_interfaces__rosidl_generator_py.so[0m
+[52.394s] [ 91%] Built target mbot_interfaces__rosidl_generator_py
+[52.442s] [ 93%] [32mBuilding C object CMakeFiles/mbot_interfaces_s__rosidl_typesupport_fastrtps_c.dir/rosidl_generator_py/mbot_interfaces/_mbot_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c.o[0m
+[52.660s] [ 94%] [32m[1mLinking C shared module rosidl_generator_py/mbot_interfaces/mbot_interfaces_s__rosidl_typesupport_fastrtps_c.so[0m
+[52.728s] [ 94%] Built target mbot_interfaces_s__rosidl_typesupport_fastrtps_c
+[52.773s] [ 95%] [32mBuilding C object CMakeFiles/mbot_interfaces_s__rosidl_typesupport_c.dir/rosidl_generator_py/mbot_interfaces/_mbot_interfaces_s.ep.rosidl_typesupport_c.c.o[0m
+[52.979s] [ 97%] [32m[1mLinking C shared module rosidl_generator_py/mbot_interfaces/mbot_interfaces_s__rosidl_typesupport_c.so[0m
+[53.044s] [ 97%] Built target mbot_interfaces_s__rosidl_typesupport_c
+[53.088s] [ 98%] [32mBuilding C object CMakeFiles/mbot_interfaces_s__rosidl_typesupport_introspection_c.dir/rosidl_generator_py/mbot_interfaces/_mbot_interfaces_s.ep.rosidl_typesupport_introspection_c.c.o[0m
+[53.288s] [100%] [32m[1mLinking C shared module rosidl_generator_py/mbot_interfaces/mbot_interfaces_s__rosidl_typesupport_introspection_c.so[0m
+[53.356s] [100%] Built target mbot_interfaces_s__rosidl_typesupport_introspection_c
+[53.383s] Invoked command in '/home/mbot/mbot_ws/build/mbot_interfaces' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/mbot/mbot_ws/build/mbot_interfaces -- -j4 -l4
+[53.386s] Invoking command in '/home/mbot/mbot_ws/build/mbot_interfaces': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/mbot/mbot_ws/build/mbot_interfaces
+[53.405s] -- Install configuration: ""
+[53.406s] -- Execute custom install script
+[53.406s] -- Symlinking: /home/mbot/mbot_ws/install/mbot_interfaces/share/ament_index/resource_index/rosidl_interfaces/mbot_interfaces
+[53.428s] -- Symlinking: /home/mbot/mbot_ws/install/mbot_interfaces/share/mbot_interfaces/msg/Encoders.json
+[53.448s] -- Symlinking: /home/mbot/mbot_ws/install/mbot_interfaces/share/mbot_interfaces/msg/MotorPWM.json
+[53.469s] -- Symlinking: /home/mbot/mbot_ws/install/mbot_interfaces/share/mbot_interfaces/msg/MotorVelocity.json
+[53.489s] -- Symlinking: /home/mbot/mbot_ws/install/mbot_interfaces/share/mbot_interfaces/msg/BatteryADC.json
+[53.510s] -- Symlinking: /home/mbot/mbot_ws/install/mbot_interfaces/share/mbot_interfaces/msg/Pose2DArray.json
+[53.532s] -- Symlinking: /home/mbot/mbot_ws/install/mbot_interfaces/include/mbot_interfaces/mbot_interfaces/msg/battery_adc.h
+[53.553s] -- Symlinking: /home/mbot/mbot_ws/install/mbot_interfaces/include/mbot_interfaces/mbot_interfaces/msg/detail/battery_adc__functions.h
+[53.573s] -- Symlinking: /home/mbot/mbot_ws/install/mbot_interfaces/include/mbot_interfaces/mbot_interfaces/msg/detail/battery_adc__struct.h
+[53.594s] -- Symlinking: /home/mbot/mbot_ws/install/mbot_interfaces/include/mbot_interfaces/mbot_interfaces/msg/detail/battery_adc__type_support.h
+[53.615s] -- Symlinking: /home/mbot/mbot_ws/install/mbot_interfaces/include/mbot_interfaces/mbot_interfaces/msg/detail/encoders__functions.h
+[53.636s] -- Symlinking: /home/mbot/mbot_ws/install/mbot_interfaces/include/mbot_interfaces/mbot_interfaces/msg/detail/encoders__struct.h
+[53.656s] -- Symlinking: /home/mbot/mbot_ws/install/mbot_interfaces/include/mbot_interfaces/mbot_interfaces/msg/detail/encoders__type_support.h
+[53.677s] -- Symlinking: /home/mbot/mbot_ws/install/mbot_interfaces/include/mbot_interfaces/mbot_interfaces/msg/detail/motor_pwm__functions.h
+[53.697s] -- Symlinking: /home/mbot/mbot_ws/install/mbot_interfaces/include/mbot_interfaces/mbot_interfaces/msg/detail/motor_pwm__struct.h
+[53.718s] -- Symlinking: /home/mbot/mbot_ws/install/mbot_interfaces/include/mbot_interfaces/mbot_interfaces/msg/detail/motor_pwm__type_support.h
+[53.741s] -- Symlinking: /home/mbot/mbot_ws/install/mbot_interfaces/include/mbot_interfaces/mbot_interfaces/msg/detail/motor_velocity__functions.h
+[53.760s] -- Symlinking: /home/mbot/mbot_ws/install/mbot_interfaces/include/mbot_interfaces/mbot_interfaces/msg/detail/motor_velocity__struct.h
+[53.780s] -- Symlinking: /home/mbot/mbot_ws/install/mbot_interfaces/include/mbot_interfaces/mbot_interfaces/msg/detail/motor_velocity__type_support.h
+[53.802s] -- Symlinking: /home/mbot/mbot_ws/install/mbot_interfaces/include/mbot_interfaces/mbot_interfaces/msg/detail/pose2_d_array__functions.h
+[53.823s] -- Symlinking: /home/mbot/mbot_ws/install/mbot_interfaces/include/mbot_interfaces/mbot_interfaces/msg/detail/pose2_d_array__struct.h
+[53.844s] -- Symlinking: /home/mbot/mbot_ws/install/mbot_interfaces/include/mbot_interfaces/mbot_interfaces/msg/detail/pose2_d_array__type_support.h
+[53.866s] -- Symlinking: /home/mbot/mbot_ws/install/mbot_interfaces/include/mbot_interfaces/mbot_interfaces/msg/encoders.h
+[53.887s] -- Symlinking: /home/mbot/mbot_ws/install/mbot_interfaces/include/mbot_interfaces/mbot_interfaces/msg/motor_pwm.h
+[53.907s] -- Symlinking: /home/mbot/mbot_ws/install/mbot_interfaces/include/mbot_interfaces/mbot_interfaces/msg/motor_velocity.h
+[53.928s] -- Symlinking: /home/mbot/mbot_ws/install/mbot_interfaces/include/mbot_interfaces/mbot_interfaces/msg/pose2_d_array.h
+[53.948s] -- Symlinking: /home/mbot/mbot_ws/install/mbot_interfaces/include/mbot_interfaces/mbot_interfaces/msg/rosidl_generator_c__visibility_control.h
+[53.970s] -- Symlinking: /home/mbot/mbot_ws/install/mbot_interfaces/share/mbot_interfaces/environment/library_path.sh
+[53.991s] -- Symlinking: /home/mbot/mbot_ws/install/mbot_interfaces/share/mbot_interfaces/environment/library_path.dsv
+[54.012s] -- Symlinking: /home/mbot/mbot_ws/install/mbot_interfaces/include/mbot_interfaces/mbot_interfaces/msg/detail/battery_adc__rosidl_typesupport_fastrtps_c.h
+[54.032s] -- Symlinking: /home/mbot/mbot_ws/install/mbot_interfaces/include/mbot_interfaces/mbot_interfaces/msg/detail/encoders__rosidl_typesupport_fastrtps_c.h
+[54.053s] -- Symlinking: /home/mbot/mbot_ws/install/mbot_interfaces/include/mbot_interfaces/mbot_interfaces/msg/detail/motor_pwm__rosidl_typesupport_fastrtps_c.h
+[54.074s] -- Symlinking: /home/mbot/mbot_ws/install/mbot_interfaces/include/mbot_interfaces/mbot_interfaces/msg/detail/motor_velocity__rosidl_typesupport_fastrtps_c.h
+[54.094s] -- Symlinking: /home/mbot/mbot_ws/install/mbot_interfaces/include/mbot_interfaces/mbot_interfaces/msg/detail/pose2_d_array__rosidl_typesupport_fastrtps_c.h
+[54.115s] -- Symlinking: /home/mbot/mbot_ws/install/mbot_interfaces/include/mbot_interfaces/mbot_interfaces/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[54.136s] -- Symlinking: /home/mbot/mbot_ws/install/mbot_interfaces/include/mbot_interfaces/mbot_interfaces/msg/detail/battery_adc__rosidl_typesupport_introspection_c.h
+[54.157s] -- Symlinking: /home/mbot/mbot_ws/install/mbot_interfaces/include/mbot_interfaces/mbot_interfaces/msg/detail/encoders__rosidl_typesupport_introspection_c.h
+[54.177s] -- Symlinking: /home/mbot/mbot_ws/install/mbot_interfaces/include/mbot_interfaces/mbot_interfaces/msg/detail/motor_pwm__rosidl_typesupport_introspection_c.h
+[54.197s] -- Symlinking: /home/mbot/mbot_ws/install/mbot_interfaces/include/mbot_interfaces/mbot_interfaces/msg/detail/motor_velocity__rosidl_typesupport_introspection_c.h
+[54.219s] -- Symlinking: /home/mbot/mbot_ws/install/mbot_interfaces/include/mbot_interfaces/mbot_interfaces/msg/detail/pose2_d_array__rosidl_typesupport_introspection_c.h
+[54.239s] -- Symlinking: /home/mbot/mbot_ws/install/mbot_interfaces/include/mbot_interfaces/mbot_interfaces/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[54.260s] -- Symlinking: /home/mbot/mbot_ws/install/mbot_interfaces/include/mbot_interfaces/mbot_interfaces/msg/battery_adc.hpp
+[54.282s] -- Symlinking: /home/mbot/mbot_ws/install/mbot_interfaces/include/mbot_interfaces/mbot_interfaces/msg/detail/battery_adc__builder.hpp
+[54.302s] -- Symlinking: /home/mbot/mbot_ws/install/mbot_interfaces/include/mbot_interfaces/mbot_interfaces/msg/detail/battery_adc__struct.hpp
+[54.323s] -- Symlinking: /home/mbot/mbot_ws/install/mbot_interfaces/include/mbot_interfaces/mbot_interfaces/msg/detail/battery_adc__traits.hpp
+[54.346s] -- Symlinking: /home/mbot/mbot_ws/install/mbot_interfaces/include/mbot_interfaces/mbot_interfaces/msg/detail/battery_adc__type_support.hpp
+[54.366s] -- Symlinking: /home/mbot/mbot_ws/install/mbot_interfaces/include/mbot_interfaces/mbot_interfaces/msg/detail/encoders__builder.hpp
+[54.386s] -- Symlinking: /home/mbot/mbot_ws/install/mbot_interfaces/include/mbot_interfaces/mbot_interfaces/msg/detail/encoders__struct.hpp
+[54.408s] -- Symlinking: /home/mbot/mbot_ws/install/mbot_interfaces/include/mbot_interfaces/mbot_interfaces/msg/detail/encoders__traits.hpp
+[54.429s] -- Symlinking: /home/mbot/mbot_ws/install/mbot_interfaces/include/mbot_interfaces/mbot_interfaces/msg/detail/encoders__type_support.hpp
+[54.449s] -- Symlinking: /home/mbot/mbot_ws/install/mbot_interfaces/include/mbot_interfaces/mbot_interfaces/msg/detail/motor_pwm__builder.hpp
+[54.469s] -- Symlinking: /home/mbot/mbot_ws/install/mbot_interfaces/include/mbot_interfaces/mbot_interfaces/msg/detail/motor_pwm__struct.hpp
+[54.490s] -- Symlinking: /home/mbot/mbot_ws/install/mbot_interfaces/include/mbot_interfaces/mbot_interfaces/msg/detail/motor_pwm__traits.hpp
+[54.510s] -- Symlinking: /home/mbot/mbot_ws/install/mbot_interfaces/include/mbot_interfaces/mbot_interfaces/msg/detail/motor_pwm__type_support.hpp
+[54.531s] -- Symlinking: /home/mbot/mbot_ws/install/mbot_interfaces/include/mbot_interfaces/mbot_interfaces/msg/detail/motor_velocity__builder.hpp
+[54.552s] -- Symlinking: /home/mbot/mbot_ws/install/mbot_interfaces/include/mbot_interfaces/mbot_interfaces/msg/detail/motor_velocity__struct.hpp
+[54.572s] -- Symlinking: /home/mbot/mbot_ws/install/mbot_interfaces/include/mbot_interfaces/mbot_interfaces/msg/detail/motor_velocity__traits.hpp
+[54.591s] -- Symlinking: /home/mbot/mbot_ws/install/mbot_interfaces/include/mbot_interfaces/mbot_interfaces/msg/detail/motor_velocity__type_support.hpp
+[54.611s] -- Symlinking: /home/mbot/mbot_ws/install/mbot_interfaces/include/mbot_interfaces/mbot_interfaces/msg/detail/pose2_d_array__builder.hpp
+[54.632s] -- Symlinking: /home/mbot/mbot_ws/install/mbot_interfaces/include/mbot_interfaces/mbot_interfaces/msg/detail/pose2_d_array__struct.hpp
+[54.651s] -- Symlinking: /home/mbot/mbot_ws/install/mbot_interfaces/include/mbot_interfaces/mbot_interfaces/msg/detail/pose2_d_array__traits.hpp
+[54.671s] -- Symlinking: /home/mbot/mbot_ws/install/mbot_interfaces/include/mbot_interfaces/mbot_interfaces/msg/detail/pose2_d_array__type_support.hpp
+[54.692s] -- Symlinking: /home/mbot/mbot_ws/install/mbot_interfaces/include/mbot_interfaces/mbot_interfaces/msg/encoders.hpp
+[54.711s] -- Symlinking: /home/mbot/mbot_ws/install/mbot_interfaces/include/mbot_interfaces/mbot_interfaces/msg/motor_pwm.hpp
+[54.730s] -- Symlinking: /home/mbot/mbot_ws/install/mbot_interfaces/include/mbot_interfaces/mbot_interfaces/msg/motor_velocity.hpp
+[54.751s] -- Symlinking: /home/mbot/mbot_ws/install/mbot_interfaces/include/mbot_interfaces/mbot_interfaces/msg/pose2_d_array.hpp
+[54.769s] -- Symlinking: /home/mbot/mbot_ws/install/mbot_interfaces/include/mbot_interfaces/mbot_interfaces/msg/rosidl_generator_cpp__visibility_control.hpp
+[54.790s] -- Symlinking: /home/mbot/mbot_ws/install/mbot_interfaces/include/mbot_interfaces/mbot_interfaces/msg/detail/battery_adc__rosidl_typesupport_fastrtps_cpp.hpp
+[54.809s] -- Symlinking: /home/mbot/mbot_ws/install/mbot_interfaces/include/mbot_interfaces/mbot_interfaces/msg/detail/encoders__rosidl_typesupport_fastrtps_cpp.hpp
+[54.830s] -- Symlinking: /home/mbot/mbot_ws/install/mbot_interfaces/include/mbot_interfaces/mbot_interfaces/msg/detail/motor_pwm__rosidl_typesupport_fastrtps_cpp.hpp
+[54.852s] -- Symlinking: /home/mbot/mbot_ws/install/mbot_interfaces/include/mbot_interfaces/mbot_interfaces/msg/detail/motor_velocity__rosidl_typesupport_fastrtps_cpp.hpp
+[54.875s] -- Symlinking: /home/mbot/mbot_ws/install/mbot_interfaces/include/mbot_interfaces/mbot_interfaces/msg/detail/pose2_d_array__rosidl_typesupport_fastrtps_cpp.hpp
+[54.898s] -- Symlinking: /home/mbot/mbot_ws/install/mbot_interfaces/include/mbot_interfaces/mbot_interfaces/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[54.921s] -- Symlinking: /home/mbot/mbot_ws/install/mbot_interfaces/include/mbot_interfaces/mbot_interfaces/msg/detail/battery_adc__rosidl_typesupport_introspection_cpp.hpp
+[54.942s] -- Symlinking: /home/mbot/mbot_ws/install/mbot_interfaces/include/mbot_interfaces/mbot_interfaces/msg/detail/encoders__rosidl_typesupport_introspection_cpp.hpp
+[54.962s] -- Symlinking: /home/mbot/mbot_ws/install/mbot_interfaces/include/mbot_interfaces/mbot_interfaces/msg/detail/motor_pwm__rosidl_typesupport_introspection_cpp.hpp
+[54.982s] -- Symlinking: /home/mbot/mbot_ws/install/mbot_interfaces/include/mbot_interfaces/mbot_interfaces/msg/detail/motor_velocity__rosidl_typesupport_introspection_cpp.hpp
+[55.002s] -- Symlinking: /home/mbot/mbot_ws/install/mbot_interfaces/include/mbot_interfaces/mbot_interfaces/msg/detail/pose2_d_array__rosidl_typesupport_introspection_cpp.hpp
+[55.023s] -- Symlinking: /home/mbot/mbot_ws/install/mbot_interfaces/share/mbot_interfaces/environment/pythonpath.sh
+[55.043s] -- Symlinking: /home/mbot/mbot_ws/install/mbot_interfaces/share/mbot_interfaces/environment/pythonpath.dsv
+[55.064s] -- Symlinking: /home/mbot/mbot_ws/install/mbot_interfaces/lib/python3.12/site-packages/mbot_interfaces-0.0.0-py3.12.egg-info/PKG-INFO
+[55.085s] -- Symlinking: /home/mbot/mbot_ws/install/mbot_interfaces/lib/python3.12/site-packages/mbot_interfaces-0.0.0-py3.12.egg-info/SOURCES.txt
+[55.106s] -- Symlinking: /home/mbot/mbot_ws/install/mbot_interfaces/lib/python3.12/site-packages/mbot_interfaces-0.0.0-py3.12.egg-info/dependency_links.txt
+[55.127s] -- Symlinking: /home/mbot/mbot_ws/install/mbot_interfaces/lib/python3.12/site-packages/mbot_interfaces-0.0.0-py3.12.egg-info/top_level.txt
+[55.148s] -- Symlinking: /home/mbot/mbot_ws/install/mbot_interfaces/lib/python3.12/site-packages/mbot_interfaces/__init__.py
+[55.169s] -- Symlinking: /home/mbot/mbot_ws/install/mbot_interfaces/lib/python3.12/site-packages/mbot_interfaces/_mbot_interfaces_s.ep.rosidl_typesupport_c.c
+[55.189s] -- Symlinking: /home/mbot/mbot_ws/install/mbot_interfaces/lib/python3.12/site-packages/mbot_interfaces/_mbot_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c
+[55.210s] -- Symlinking: /home/mbot/mbot_ws/install/mbot_interfaces/lib/python3.12/site-packages/mbot_interfaces/_mbot_interfaces_s.ep.rosidl_typesupport_introspection_c.c
+[55.232s] -- Symlinking: /home/mbot/mbot_ws/install/mbot_interfaces/lib/python3.12/site-packages/mbot_interfaces/mbot_interfaces_s__rosidl_typesupport_c.so
+[55.254s] -- Symlinking: /home/mbot/mbot_ws/install/mbot_interfaces/lib/python3.12/site-packages/mbot_interfaces/mbot_interfaces_s__rosidl_typesupport_fastrtps_c.so
+[55.275s] -- Symlinking: /home/mbot/mbot_ws/install/mbot_interfaces/lib/python3.12/site-packages/mbot_interfaces/mbot_interfaces_s__rosidl_typesupport_introspection_c.so
+[55.297s] -- Symlinking: /home/mbot/mbot_ws/install/mbot_interfaces/lib/python3.12/site-packages/mbot_interfaces/msg/__init__.py
+[55.319s] -- Symlinking: /home/mbot/mbot_ws/install/mbot_interfaces/lib/python3.12/site-packages/mbot_interfaces/msg/_battery_adc.py
+[55.340s] -- Symlinking: /home/mbot/mbot_ws/install/mbot_interfaces/lib/python3.12/site-packages/mbot_interfaces/msg/_battery_adc_s.c
+[55.361s] -- Symlinking: /home/mbot/mbot_ws/install/mbot_interfaces/lib/python3.12/site-packages/mbot_interfaces/msg/_encoders.py
+[55.382s] -- Symlinking: /home/mbot/mbot_ws/install/mbot_interfaces/lib/python3.12/site-packages/mbot_interfaces/msg/_encoders_s.c
+[55.404s] -- Symlinking: /home/mbot/mbot_ws/install/mbot_interfaces/lib/python3.12/site-packages/mbot_interfaces/msg/_motor_pwm.py
+[55.425s] -- Symlinking: /home/mbot/mbot_ws/install/mbot_interfaces/lib/python3.12/site-packages/mbot_interfaces/msg/_motor_pwm_s.c
+[55.447s] -- Symlinking: /home/mbot/mbot_ws/install/mbot_interfaces/lib/python3.12/site-packages/mbot_interfaces/msg/_motor_velocity.py
+[55.468s] -- Symlinking: /home/mbot/mbot_ws/install/mbot_interfaces/lib/python3.12/site-packages/mbot_interfaces/msg/_motor_velocity_s.c
+[55.489s] -- Symlinking: /home/mbot/mbot_ws/install/mbot_interfaces/lib/python3.12/site-packages/mbot_interfaces/msg/_pose2_d_array.py
+[55.512s] -- Symlinking: /home/mbot/mbot_ws/install/mbot_interfaces/lib/python3.12/site-packages/mbot_interfaces/msg/_pose2_d_array_s.c
+[55.533s] -- Up-to-date symlink: /home/mbot/mbot_ws/install/mbot_interfaces/lib/python3.12/site-packages/mbot_interfaces/mbot_interfaces_s__rosidl_typesupport_fastrtps_c.so
+[55.533s] -- Up-to-date symlink: /home/mbot/mbot_ws/install/mbot_interfaces/lib/python3.12/site-packages/mbot_interfaces/mbot_interfaces_s__rosidl_typesupport_introspection_c.so
+[55.534s] -- Up-to-date symlink: /home/mbot/mbot_ws/install/mbot_interfaces/lib/python3.12/site-packages/mbot_interfaces/mbot_interfaces_s__rosidl_typesupport_c.so
+[55.534s] -- Symlinking: /home/mbot/mbot_ws/install/mbot_interfaces/share/mbot_interfaces/msg/Encoders.idl
+[55.555s] -- Symlinking: /home/mbot/mbot_ws/install/mbot_interfaces/share/mbot_interfaces/msg/MotorPWM.idl
+[55.575s] -- Symlinking: /home/mbot/mbot_ws/install/mbot_interfaces/share/mbot_interfaces/msg/MotorVelocity.idl
+[55.595s] -- Symlinking: /home/mbot/mbot_ws/install/mbot_interfaces/share/mbot_interfaces/msg/BatteryADC.idl
+[55.616s] -- Symlinking: /home/mbot/mbot_ws/install/mbot_interfaces/share/mbot_interfaces/msg/Pose2DArray.idl
+[55.639s] -- Symlinking: /home/mbot/mbot_ws/install/mbot_interfaces/share/mbot_interfaces/msg/Encoders.msg
+[55.664s] -- Symlinking: /home/mbot/mbot_ws/install/mbot_interfaces/share/mbot_interfaces/msg/MotorPWM.msg
+[55.692s] -- Symlinking: /home/mbot/mbot_ws/install/mbot_interfaces/share/mbot_interfaces/msg/MotorVelocity.msg
+[55.719s] -- Symlinking: /home/mbot/mbot_ws/install/mbot_interfaces/share/mbot_interfaces/msg/BatteryADC.msg
+[55.746s] -- Symlinking: /home/mbot/mbot_ws/install/mbot_interfaces/share/mbot_interfaces/msg/Pose2DArray.msg
+[55.771s] -- Symlinking: /home/mbot/mbot_ws/install/mbot_interfaces/share/ament_index/resource_index/package_run_dependencies/mbot_interfaces
+[55.793s] -- Symlinking: /home/mbot/mbot_ws/install/mbot_interfaces/share/ament_index/resource_index/parent_prefix_path/mbot_interfaces
+[55.814s] -- Symlinking: /home/mbot/mbot_ws/install/mbot_interfaces/share/mbot_interfaces/environment/ament_prefix_path.sh
+[55.838s] -- Symlinking: /home/mbot/mbot_ws/install/mbot_interfaces/share/mbot_interfaces/environment/ament_prefix_path.dsv
+[55.868s] -- Symlinking: /home/mbot/mbot_ws/install/mbot_interfaces/share/mbot_interfaces/environment/path.sh
+[55.890s] -- Symlinking: /home/mbot/mbot_ws/install/mbot_interfaces/share/mbot_interfaces/environment/path.dsv
+[55.913s] -- Symlinking: /home/mbot/mbot_ws/install/mbot_interfaces/share/mbot_interfaces/local_setup.bash
+[55.939s] -- Symlinking: /home/mbot/mbot_ws/install/mbot_interfaces/share/mbot_interfaces/local_setup.sh
+[55.960s] -- Symlinking: /home/mbot/mbot_ws/install/mbot_interfaces/share/mbot_interfaces/local_setup.zsh
+[55.982s] -- Symlinking: /home/mbot/mbot_ws/install/mbot_interfaces/share/mbot_interfaces/local_setup.dsv
+[56.003s] -- Symlinking: /home/mbot/mbot_ws/install/mbot_interfaces/share/mbot_interfaces/package.dsv
+[56.027s] -- Symlinking: /home/mbot/mbot_ws/install/mbot_interfaces/share/ament_index/resource_index/packages/mbot_interfaces
+[56.049s] -- Symlinking: /home/mbot/mbot_ws/install/mbot_interfaces/share/mbot_interfaces/cmake/rosidl_cmake-extras.cmake
+[56.070s] -- Symlinking: /home/mbot/mbot_ws/install/mbot_interfaces/share/mbot_interfaces/cmake/ament_cmake_export_dependencies-extras.cmake
+[56.107s] -- Symlinking: /home/mbot/mbot_ws/install/mbot_interfaces/share/mbot_interfaces/cmake/ament_cmake_export_include_directories-extras.cmake
+[56.134s] -- Symlinking: /home/mbot/mbot_ws/install/mbot_interfaces/share/mbot_interfaces/cmake/ament_cmake_export_libraries-extras.cmake
+[56.158s] -- Symlinking: /home/mbot/mbot_ws/install/mbot_interfaces/share/mbot_interfaces/cmake/ament_cmake_export_targets-extras.cmake
+[56.181s] -- Symlinking: /home/mbot/mbot_ws/install/mbot_interfaces/share/mbot_interfaces/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[56.205s] -- Symlinking: /home/mbot/mbot_ws/install/mbot_interfaces/share/mbot_interfaces/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[56.230s] -- Symlinking: /home/mbot/mbot_ws/install/mbot_interfaces/share/mbot_interfaces/cmake/mbot_interfacesConfig.cmake
+[56.252s] -- Symlinking: /home/mbot/mbot_ws/install/mbot_interfaces/share/mbot_interfaces/cmake/mbot_interfacesConfig-version.cmake
+[56.277s] -- Symlinking: /home/mbot/mbot_ws/install/mbot_interfaces/share/mbot_interfaces/package.xml
+[56.304s] -- Installing: /home/mbot/mbot_ws/install/mbot_interfaces/lib/libmbot_interfaces__rosidl_generator_c.so
+[56.305s] -- Set non-toolchain portion of runtime path of "/home/mbot/mbot_ws/install/mbot_interfaces/lib/libmbot_interfaces__rosidl_generator_c.so" to ""
+[56.305s] -- Installing: /home/mbot/mbot_ws/install/mbot_interfaces/lib/libmbot_interfaces__rosidl_typesupport_fastrtps_c.so
+[56.307s] -- Set non-toolchain portion of runtime path of "/home/mbot/mbot_ws/install/mbot_interfaces/lib/libmbot_interfaces__rosidl_typesupport_fastrtps_c.so" to ""
+[56.308s] -- Installing: /home/mbot/mbot_ws/install/mbot_interfaces/lib/libmbot_interfaces__rosidl_typesupport_introspection_c.so
+[56.309s] -- Set non-toolchain portion of runtime path of "/home/mbot/mbot_ws/install/mbot_interfaces/lib/libmbot_interfaces__rosidl_typesupport_introspection_c.so" to ""
+[56.309s] -- Installing: /home/mbot/mbot_ws/install/mbot_interfaces/lib/libmbot_interfaces__rosidl_typesupport_c.so
+[56.310s] -- Set non-toolchain portion of runtime path of "/home/mbot/mbot_ws/install/mbot_interfaces/lib/libmbot_interfaces__rosidl_typesupport_c.so" to ""
+[56.310s] -- Installing: /home/mbot/mbot_ws/install/mbot_interfaces/lib/libmbot_interfaces__rosidl_typesupport_fastrtps_cpp.so
+[56.310s] -- Set non-toolchain portion of runtime path of "/home/mbot/mbot_ws/install/mbot_interfaces/lib/libmbot_interfaces__rosidl_typesupport_fastrtps_cpp.so" to ""
+[56.310s] -- Installing: /home/mbot/mbot_ws/install/mbot_interfaces/lib/libmbot_interfaces__rosidl_typesupport_introspection_cpp.so
+[56.311s] -- Set non-toolchain portion of runtime path of "/home/mbot/mbot_ws/install/mbot_interfaces/lib/libmbot_interfaces__rosidl_typesupport_introspection_cpp.so" to ""
+[56.311s] -- Installing: /home/mbot/mbot_ws/install/mbot_interfaces/lib/libmbot_interfaces__rosidl_typesupport_cpp.so
+[56.312s] -- Set non-toolchain portion of runtime path of "/home/mbot/mbot_ws/install/mbot_interfaces/lib/libmbot_interfaces__rosidl_typesupport_cpp.so" to ""
+[56.441s] Listing '/home/mbot/mbot_ws/install/mbot_interfaces/lib/python3.12/site-packages/mbot_interfaces'...
+[56.442s] Compiling '/home/mbot/mbot_ws/install/mbot_interfaces/lib/python3.12/site-packages/mbot_interfaces/__init__.py'...
+[56.442s] Listing '/home/mbot/mbot_ws/install/mbot_interfaces/lib/python3.12/site-packages/mbot_interfaces/msg'...
+[56.443s] Compiling '/home/mbot/mbot_ws/install/mbot_interfaces/lib/python3.12/site-packages/mbot_interfaces/msg/__init__.py'...
+[56.443s] Compiling '/home/mbot/mbot_ws/install/mbot_interfaces/lib/python3.12/site-packages/mbot_interfaces/msg/_battery_adc.py'...
+[56.443s] Compiling '/home/mbot/mbot_ws/install/mbot_interfaces/lib/python3.12/site-packages/mbot_interfaces/msg/_encoders.py'...
+[56.444s] Compiling '/home/mbot/mbot_ws/install/mbot_interfaces/lib/python3.12/site-packages/mbot_interfaces/msg/_motor_pwm.py'...
+[56.444s] Compiling '/home/mbot/mbot_ws/install/mbot_interfaces/lib/python3.12/site-packages/mbot_interfaces/msg/_motor_velocity.py'...
+[56.444s] Compiling '/home/mbot/mbot_ws/install/mbot_interfaces/lib/python3.12/site-packages/mbot_interfaces/msg/_pose2_d_array.py'...
+[56.471s] -- Installing: /home/mbot/mbot_ws/install/mbot_interfaces/lib/libmbot_interfaces__rosidl_generator_py.so
+[56.472s] -- Set non-toolchain portion of runtime path of "/home/mbot/mbot_ws/install/mbot_interfaces/lib/libmbot_interfaces__rosidl_generator_py.so" to ""
+[56.473s] -- Installing: /home/mbot/mbot_ws/install/mbot_interfaces/share/mbot_interfaces/cmake/export_mbot_interfaces__rosidl_generator_cExport.cmake
+[56.473s] -- Installing: /home/mbot/mbot_ws/install/mbot_interfaces/share/mbot_interfaces/cmake/export_mbot_interfaces__rosidl_generator_cExport-noconfig.cmake
+[56.473s] -- Installing: /home/mbot/mbot_ws/install/mbot_interfaces/share/mbot_interfaces/cmake/export_mbot_interfaces__rosidl_typesupport_fastrtps_cExport.cmake
+[56.474s] -- Installing: /home/mbot/mbot_ws/install/mbot_interfaces/share/mbot_interfaces/cmake/export_mbot_interfaces__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[56.474s] -- Installing: /home/mbot/mbot_ws/install/mbot_interfaces/share/mbot_interfaces/cmake/mbot_interfaces__rosidl_typesupport_introspection_cExport.cmake
+[56.475s] -- Installing: /home/mbot/mbot_ws/install/mbot_interfaces/share/mbot_interfaces/cmake/mbot_interfaces__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[56.475s] -- Installing: /home/mbot/mbot_ws/install/mbot_interfaces/share/mbot_interfaces/cmake/mbot_interfaces__rosidl_typesupport_cExport.cmake
+[56.477s] -- Installing: /home/mbot/mbot_ws/install/mbot_interfaces/share/mbot_interfaces/cmake/mbot_interfaces__rosidl_typesupport_cExport-noconfig.cmake
+[56.478s] -- Installing: /home/mbot/mbot_ws/install/mbot_interfaces/share/mbot_interfaces/cmake/export_mbot_interfaces__rosidl_generator_cppExport.cmake
+[56.478s] -- Installing: /home/mbot/mbot_ws/install/mbot_interfaces/share/mbot_interfaces/cmake/export_mbot_interfaces__rosidl_typesupport_fastrtps_cppExport.cmake
+[56.478s] -- Installing: /home/mbot/mbot_ws/install/mbot_interfaces/share/mbot_interfaces/cmake/export_mbot_interfaces__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[56.479s] -- Installing: /home/mbot/mbot_ws/install/mbot_interfaces/share/mbot_interfaces/cmake/mbot_interfaces__rosidl_typesupport_introspection_cppExport.cmake
+[56.479s] -- Installing: /home/mbot/mbot_ws/install/mbot_interfaces/share/mbot_interfaces/cmake/mbot_interfaces__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[56.479s] -- Installing: /home/mbot/mbot_ws/install/mbot_interfaces/share/mbot_interfaces/cmake/mbot_interfaces__rosidl_typesupport_cppExport.cmake
+[56.479s] -- Installing: /home/mbot/mbot_ws/install/mbot_interfaces/share/mbot_interfaces/cmake/mbot_interfaces__rosidl_typesupport_cppExport-noconfig.cmake
+[56.480s] -- Installing: /home/mbot/mbot_ws/install/mbot_interfaces/share/mbot_interfaces/cmake/export_mbot_interfaces__rosidl_generator_pyExport.cmake
+[56.480s] -- Installing: /home/mbot/mbot_ws/install/mbot_interfaces/share/mbot_interfaces/cmake/export_mbot_interfaces__rosidl_generator_pyExport-noconfig.cmake
+[56.488s] Invoked command in '/home/mbot/mbot_ws/build/mbot_interfaces' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/mbot/mbot_ws/build/mbot_interfaces

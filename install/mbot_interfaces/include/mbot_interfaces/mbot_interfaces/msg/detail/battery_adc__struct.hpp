@@ -1,0 +1,1 @@
+/home/mbot/mbot_ws/build/mbot_interfaces/rosidl_generator_cpp/mbot_interfaces/msg/detail/battery_adc__struct.hpp
